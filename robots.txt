@@ -1,0 +1,8 @@
+# The hostname root is the only robots.txt a crawler reads on GitHub Pages, and
+# the site itself is published under /ara-site/. Everything on this hostname is
+# meant to be crawled: this root only redirects to the project page, and the
+# project page carries its own copy that documents the same rule.
+User-agent: *
+Allow: /
+
+Sitemap: https://ara-ai-dev.github.io/ara-site/sitemap.xml
